@@ -55,14 +55,15 @@ metric-by-metric comparison.
 - [x] Pinned starter cloned, Lean 4.35.0 toolchain installed
 - [x] Baseline + winner claims re-scored locally (all exact)
 - [x] Top verified submissions downloaded and studied
-- [ ] Baseline `lake build` green locally (Mathlib cache done — 9,031 files;
-  build in progress)
-- [ ] First candidate beating 379,402
-- [ ] Submission (needs my zkGolf API token — account step is mine alone)
-
-## Layout
-
-- `docs/SCORING.md` — exact scoring formula from the pinned repo, with levers
-- `docs/TEARDOWN.md` — baseline vs winners, metric by metric
-- `docs/SOL_PROMPT.md` — the brief given to Sol (verifier/builder seat)
-- `submission/` — our candidate (Main.lean + modules + claim.json) when ready
+- [x] **Round 1 VERIFIED on zkGolf: 378,979** — submission
+  [e4710d43](https://zk.golf/submissions/e4710d43-b548-4777-ae72-6a06bd135031),
+  verified 2026-12-02. Code in `submission/` (design: ChatGPT Sol 6.1).
+  Note: the board has since moved — leader is mmahut at 334,669
+  (advice 5, fixed 10, expr_mults 21, query_evals 28, opened 20,
+  perm_columns 2, used_rows 1901).
+- [x] Round 2 configuration experiments scored with the pinned scorer
+  (`experiments/round2/`): leader config reproduces 334,669 exactly;
+  `singlePortRotation` probes 330,511 and `packedSpread` probes 325,965 —
+  both conditional on achieving used_rows 1901 in a real layout, and
+  packedSpread additionally needs in-circuit packet bounds.
+- [ ] Round 3: full layout at the frontier config, target sub-330,000
