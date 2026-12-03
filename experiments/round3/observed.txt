@@ -1,0 +1,9 @@
+public frontier                              rows=2022 proof=1552 work=28508160 score=323893
+one fewer query                              rows=2022 proof=1520 work=28506112 score=319735
+one fewer multiplication                     rows=2022 proof=1552 work=28499968 score=323858
+11 fewer multiplications                     rows=2022 proof=1552 work=28418048 score=323505
+11 fewer multiplications + extra query       rows=2022 proof=1584 work=28420096 score=327664
+1901 hypothetical rows                       rows=1901 proof=1552 work=28113397 score=322195
+fixed instruction rows=1998 unique controls=163 constant pool=180
+rows where unconditionally dropping kc from spread-cut changes its linear kernel: 1463
+Only the unchanged public claim has a board-verified layout. All edits are counterfactual scorer inputs.
