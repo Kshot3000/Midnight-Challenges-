@@ -67,3 +67,7 @@ metric-by-metric comparison.
   both conditional on achieving used_rows 1901 in a real layout, and
   packedSpread additionally needs in-circuit packet bounds.
 - [ ] Round 3: full layout at the frontier config, target sub-330,000
+
+## License
+
+My own notes, scripts and proofs are open source under [Apache-2.0](LICENSE). The contest entry in `submission/` and `experiments/round2/ConfigProbe.lean` build on other contestants' published entries, so they are not covered. [NOTICE](NOTICE) lists each one with credit.

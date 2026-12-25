@@ -1,0 +1,19 @@
+Midnight Challenges
+Copyright 2026 Kshot3000
+
+The README files, docs/, experiments/round2/PackedBalance.lean,
+experiments/round2/score-probes.py and experiments/round2/compiled-measurements.json
+are licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Not covered by that license
+---------------------------
+These files contain other zkGolf contestants' work. Their published entries carry
+no license file, so this repository grants no license for them:
+
+- submission/*.lean and submission/claim.json build on mitschabaude's verified entry
+  https://zk.golf/submissions/a048b19b-2b0b-4d3e-9905-1afd3f3c69c8
+  About 99% of the Lean lines are the same. The changes are mostly in
+  GateEquations.lean and Config.lean.
+- experiments/round2/ConfigProbe.lean builds on the shared two-lane hybrid in
+  mmahut's entry, credited there to rot256 and subsequent contributors
+  https://zk.golf/submissions/2383e067-e65f-4a16-a9fd-04f81a66c474
